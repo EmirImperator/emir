@@ -1,0 +1,11 @@
+h1{
+    display: flex;
+    justify-content: center;
+    color: gold;
+}
+span{
+    img{
+        width: 550px;
+        height: 550px;
+    }
+}
