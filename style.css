@@ -2,10 +2,18 @@ h1{
     display: flex;
     justify-content: center;
     color: gold;
+} 
+body{
+     display:flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative
+   flex-direction:row;
 }
-span{
-    img{
-        width: 550px;
+ img{
+        width: 450px;
         height: 550px;
     }
+body{
+        background-image:url(https://i.pinimg.com/originals/ea/29/d9/ea29d906ef68aa9d3d69df569247b231.jpg)
 }
